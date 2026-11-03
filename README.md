@@ -25,7 +25,7 @@ Not Much.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,mongodb,redis,git&theme=dark&perline=10" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=js,nextjs,nodejs,express,mongodb,redis,git&theme=dark&perline=10" alt="Tech Stack" />
 <img src="https://cdn.simpleicons.org/socketdotio/white" width="42" height="42" alt="Socket.IO" />
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/gsap/88CE02" width="42" height="42" alt="GSAP" />
@@ -76,13 +76,11 @@ Not Much.
 
 ---
 
-##  ME
+##  ME :)
 
  
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=19&duration=2200&pause=1200&color=22D3EE&center=true&vCenter=true&width=570&lines=%5B+OPEN+FOR+PROJECTS+%26+COLLABORATIONS+%5D;drop+me+a+message+%E2%86%93" alt="Open for projects and collaborations" />
 <br/><br/>
 <a href="mailto:geniusandsmart123@gmail.com">
   <img src="https://img.shields.io/badge/%E2%9C%89%20geniusandsmart123%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Yuvraj" />
