@@ -85,8 +85,4 @@ Not Much.
 <a href="mailto:geniusandsmart123@gmail.com">
   <img src="https://img.shields.io/badge/%E2%9C%89%20geniusandsmart123%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Yuvraj" />
 </a>
-&nbsp;
-<a href="https://www.fiverr.com/s/yv3ZQmq">
-  <img src="https://img.shields.io/badge/Find%20me%20on-Fiverr-0F172A?style=for-the-badge&logo=fiverr&logoColor=1DBF73" alt="Fiverr profile" />
-</a>
 </div>
