@@ -1,31 +1,36 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Yuvraj — engineering the invisible, animating the visible" width="100%" />
+</p>
 
-# Yuvraj.
+<p align="center">
+  <a href="mailto:geniusandsmart123@gmail.com">email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.fiverr.com/s/yv3ZQmq">work with me</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Yvuraj001?tab=repositories">repositories</a>
+</p>
 
-**I build the parts users don't see — and the interactions they remember.**
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>01 / NOW BUILDING</h3>
+      <h2><a href="https://github.com/Yvuraj001/Backend_Server">Backend Server ↗</a></h2>
+      <p>A security-first authentication backend built around real sessions—not just a login form.</p>
+      <p><code>OAuth</code> <code>2FA</code> <code>JWT</code> <code>email verification</code> <code>account recovery</code></p>
+    </td>
+    <td width="38%" valign="top">
+      <h3>02 / CURRENTLY INTO</h3>
+      <p>→ secure backend systems</p>
+      <p>→ real-time experiences</p>
+      <p>→ motion that feels physical</p>
+    </td>
+  </tr>
+</table>
 
-Learning full-stack development by shipping real projects.
+### 03 / WORKING SET
 
-[work](#01--building) · [email](mailto:geniusandsmart123@gmail.com) · [available for hire](https://www.fiverr.com/s/yv3ZQmq)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nextjs,nodejs,express,mongodb,redis,git&theme=dark" alt="JavaScript, Next.js, Node.js, Express, MongoDB, Redis and Git" />
+</p>
 
-</div>
-
----
-
-### 01 / building
-
-#### [Backend Server ↗](https://github.com/Yvuraj001/Backend_Server)
-
-A security-first authentication backend with session management, Google OAuth, 2FA, email verification, and account recovery.
-
-`Node.js` `Express` `MongoDB` `JWT` `Redis`
-
----
-
-### 02 / toolkit
-
-`JavaScript` · `Next.js` · `Node.js` · `Express` · `MongoDB` · `Redis` · `Socket.IO` · `GSAP`
-
----
-
-<sub>Currently interested in secure backends, real-time systems, and motion that feels physical.</sub>
+<p><sub>Learning in public. Shipping when it works. Rebuilding when I understand it better.</sub></p>
